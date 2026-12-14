@@ -12,7 +12,7 @@ window.LAM_CONFIG = {
   // Product links. Point these at the lam.my subdomains once DNS is live.
   links: {
     masterbot: "https://masterbot.lam.my",
-    masterads: "https://ads.lam.my",
+    masterads: "https://ads.pibot.io/",
     masterblast: "https://blaster.lam.my",
     // Live Pibot demo bot. Switch to https://chat.lam.my once that domain is set up.
     pibotDemo: "https://viewer.pibot.io/main"
